@@ -67,3 +67,13 @@ employee-management-kubernetes/
 │   ├── db.js
 │   ├── package.json
 │   └── server
+## Project Screenshots
+
+### Application Screenshot 1
+![Application Screenshot 1](Screenshot%202026-12-08%20200042.png)
+
+### Application Screenshot 2
+![Application Screenshot 2](Screenshot%202026-12-08%20200222.png)
+
+### Application Screenshot 3
+![Application Screenshot 3](Screenshot%202026-12-08%20200609.png)
